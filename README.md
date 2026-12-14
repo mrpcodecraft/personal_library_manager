@@ -97,4 +97,4 @@ npm run test:report
 
 ## License
 
-MIT
+Apache-2.0
